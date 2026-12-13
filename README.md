@@ -1,6 +1,6 @@
 # wobnex
 
-09/12/26 - removed jailbroken notify from kernel.js + updated payload to nexhen v1.05
+09/12/26 - removed jailbroken notify from kernel.js + updated payload to nexhen v1.10
 -----------------------------------------
 
 
